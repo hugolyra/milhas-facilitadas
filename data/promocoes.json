@@ -328,5 +328,20 @@
   "link": "https://pontospravoar.com/pink-friday-livelo-oferece-56-6-porcento-desconto-compra-pontos-3-porcento-pix/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/": {
+  "id": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-11-29",
+  "publicado": "2026-11-29T12:00:01+00:00",
+  "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "status": "ativa"
  }
 }
