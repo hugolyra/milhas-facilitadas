@@ -358,5 +358,20 @@
   "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
   "fonte": "Pontos pra Voar",
   "status": "encerrada"
+ },
+ "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/": {
+  "id": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "caixa",
+  "percentual": 120,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-11-30",
+  "publicado": "2026-11-30T12:03:53+00:00",
+  "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+  "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
+  "fonte": "Pontos pra Voar",
+  "status": "ativa"
  }
 }
