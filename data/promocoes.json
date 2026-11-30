@@ -192,7 +192,7 @@
   "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos Livelo",
   "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-livelo/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/latam-pass-e-premmia-oferecem-ate-60-de-bonus-na-transferencia-de-pontos/": {
   "id": "https://pontospravoar.com/latam-pass-e-premmia-oferecem-ate-60-de-bonus-na-transferencia-de-pontos/",
@@ -207,7 +207,7 @@
   "titulo": "LATAM Pass e Premmia oferecem até 60% de bônus na transferência de pontos",
   "link": "https://pontospravoar.com/latam-pass-e-premmia-oferecem-ate-60-de-bonus-na-transferencia-de-pontos/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/livelo-oferece-ate-571-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2913/": {
   "id": "https://passageirodeprimeira.com/livelo-oferece-ate-571-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2913/",
@@ -342,6 +342,21 @@
   "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
   "fonte": "Passageiro de Primeira",
-  "status": "ativa"
+  "status": "encerrada"
+ },
+ "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/": {
+  "id": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-11-29",
+  "publicado": "2026-11-29T18:00:33+00:00",
+  "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
+  "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
+  "fonte": "Pontos pra Voar",
+  "status": "encerrada"
  }
 }
