@@ -49,9 +49,9 @@
   },
   "latam": {
    "aquisicao": {
-    "valor": 29.13,
+    "valor": 23.3,
     "via": "livelo",
-    "bonus": 0
+    "bonus": 25
    },
    "aquisicao_tipica": {
     "valor": 23.3,

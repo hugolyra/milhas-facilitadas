@@ -418,5 +418,50 @@
   "link": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
   "fonte": "Passageiro de Primeira",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/": {
+  "id": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
+  "tipo": "compra",
+  "programa": null,
+  "origem": null,
+  "percentual": 45,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-01T21:15:50+00:00",
+  "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+  "link": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/": {
+  "id": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-01T16:00:24+00:00",
+  "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+  "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/latam-pass-sicredi-oferecem-25-porcento-bonus-transferencia-pontos/": {
+  "id": "https://pontospravoar.com/latam-pass-sicredi-oferecem-25-porcento-bonus-transferencia-pontos/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-01T14:00:35+00:00",
+  "titulo": "LATAM Pass e Sicredi oferecem 25% de bônus na transferência de pontos",
+  "link": "https://pontospravoar.com/latam-pass-sicredi-oferecem-25-porcento-bonus-transferencia-pontos/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
