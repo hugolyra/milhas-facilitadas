@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-01",
  "custo_origem": {
   "livelo": {
    "valor": 29.13,
@@ -15,9 +15,9 @@
  "programas": {
   "smiles": {
    "aquisicao": {
-    "valor": 16.18,
+    "valor": 29.13,
     "via": "livelo",
-    "bonus": 80
+    "bonus": 0
    },
    "aquisicao_tipica": {
     "valor": 16.18,
@@ -56,7 +56,7 @@
    "aquisicao_tipica": {
     "valor": 23.3,
     "via": "livelo",
-    "bonus_mediano": 25.0
+    "bonus_mediano": 25
    },
    "mercado": {
     "valor": 24.0,

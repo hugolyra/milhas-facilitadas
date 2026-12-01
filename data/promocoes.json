@@ -222,7 +222,7 @@
   "titulo": "Livelo oferece até 57,1 % de desconto na compra de pontos para assinantes do Clube – milheiro a partir de R$ 29,13",
   "link": "https://passageirodeprimeira.com/livelo-oferece-ate-571-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2913/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/apenas-hoje-esfera-oferece-80-de-bonus-nas-transferencias-para-o-connectmiles/": {
   "id": "https://passageirodeprimeira.com/apenas-hoje-esfera-oferece-80-de-bonus-nas-transferencias-para-o-connectmiles/",
@@ -237,7 +237,7 @@
   "titulo": "Apenas hoje! Esfera oferece 80% de bônus nas transferências para o ConnectMiles",
   "link": "https://passageirodeprimeira.com/apenas-hoje-esfera-oferece-80-de-bonus-nas-transferencias-para-o-connectmiles/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/livelo-oferece-ate-566-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2947/": {
   "id": "https://passageirodeprimeira.com/livelo-oferece-ate-566-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2947/",
@@ -252,7 +252,7 @@
   "titulo": "Livelo oferece até 56,6% de desconto na compra de pontos para assinantes do Clube – milheiro a partir de R$ 29,47",
   "link": "https://passageirodeprimeira.com/livelo-oferece-ate-566-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2947/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/so-hoje-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-da-esfera/": {
   "id": "https://passageirodeprimeira.com/so-hoje-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-da-esfera/",
@@ -282,7 +282,7 @@
   "titulo": "Apenas hoje! Esfera oferece 80% de bônus na transferência de pontos para o ConnectMiles",
   "link": "https://pontospravoar.com/apenas-hoje-esfera-oferece-80-porcento-bonus-transferencia-pontos-connectmiles/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/orange-friday-smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-com-parceiros/": {
   "id": "https://pontospravoar.com/orange-friday-smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-com-parceiros/",
@@ -297,7 +297,7 @@
   "titulo": "Orange Friday! Smiles oferece até 80% de bônus nas transferências de pontos com parceiros + 79% OFF na compra de milhas",
   "link": "https://pontospravoar.com/orange-friday-smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-com-parceiros/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/so-hoje-azul-fidelidade-ate-120-porcento-bonus-transferencia-pontos-esfera-azul-friday/": {
   "id": "https://pontospravoar.com/so-hoje-azul-fidelidade-ate-120-porcento-bonus-transferencia-pontos-esfera-azul-friday/",
@@ -327,7 +327,7 @@
   "titulo": "Pink Friday! Livelo oferece 56,6% de desconto na compra de pontos + 3% no Pix",
   "link": "https://pontospravoar.com/pink-friday-livelo-oferece-56-6-porcento-desconto-compra-pontos-3-porcento-pix/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/": {
   "id": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
@@ -372,6 +372,51 @@
   "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
   "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
   "fonte": "Pontos pra Voar",
-  "status": "ativa"
+  "status": "encerrada"
+ },
+ "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/": {
+  "id": "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
+  "tipo": "compra",
+  "programa": "livelo",
+  "origem": null,
+  "percentual": null,
+  "milheiro": 29.47,
+  "cpm": null,
+  "prazo": "2026-11-30",
+  "publicado": "2026-11-30T19:50:23+00:00",
+  "titulo": "Último dia para comprar pontos Livelo com 56,6% de desconto – milheiro a partir de R$ 29,47",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
+  "fonte": "Passageiro de Primeira",
+  "status": "encerrada"
+ },
+ "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/": {
+  "id": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-11-30",
+  "publicado": "2026-11-30T15:00:02+00:00",
+  "titulo": "Últimas horas! ALL Accor oferece até 25% de bônus nas transferências de milhas do LATAM Pass",
+  "link": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "status": "encerrada"
+ },
+ "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/": {
+  "id": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "caixa",
+  "percentual": 120,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-11-30T13:40:54+00:00",
+  "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
+  "link": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
  }
 }
