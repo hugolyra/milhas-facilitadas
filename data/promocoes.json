@@ -463,5 +463,50 @@
   "link": "https://pontospravoar.com/latam-pass-sicredi-oferecem-25-porcento-bonus-transferencia-pontos/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/": {
+  "id": "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-02T18:30:17+00:00",
+  "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
+  "link": "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/": {
+  "id": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "livelo",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-02T12:16:17+00:00",
+  "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/": {
+  "id": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "livelo",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-02T12:01:27+00:00",
+  "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+  "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
