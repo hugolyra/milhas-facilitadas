@@ -508,5 +508,20 @@
   "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/": {
+  "id": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "todos",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-03T11:00:50+00:00",
+  "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
+  "link": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
