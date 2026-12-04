@@ -107,3 +107,14 @@ def test_programa_aereo_vendendo_milhas_com_desconto():
     p = bonus.extrair("LATAM Pass vende milhas com 66% de desconto: milheiro a R$ 23,80",
                       "x", datetime.fromisoformat("2026-11-20T10:00:00+00:00"), "T")
     assert (p["tipo"], p["programa"], p["percentual"], p["milheiro"]) == ("compra", "latam", 66, 23.80)
+
+
+def test_titulos_reais_de_dezembro():
+    from datetime import datetime
+    q = datetime.fromisoformat("2026-12-04T11:00:00+00:00")
+    a = bonus.extrair("Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo", "a", q, "T")
+    assert (a["programa"], a["origem"], a["percentual"], a["prazo"]) == ("azul", "livelo", 100, "2026-12-04")
+    b = bonus.extrair("LATAM Pass oferece 25% de bônus nas transferências do PicPay", "b", q, "T")
+    assert (b["programa"], b["origem"]) == ("latam", "picpay")
+    c = bonus.extrair("Flying Blue oferece até 45% de desconto na compra de milhas", "c", q, "T")
+    assert (c["tipo"], c["programa"], c["percentual"]) == ("compra", "flyingblue", 45)
