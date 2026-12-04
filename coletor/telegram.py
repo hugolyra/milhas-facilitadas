@@ -17,7 +17,12 @@ NOMES = {"smiles": "Smiles", "azul": "Azul Fidelidade", "latam": "LATAM Pass", "
          "esfera": "Esfera", "accor": "ALL Accor", "todos": "todos os parceiros", "inter": "Inter Loop",
          "premmia": "Premmia", "c6": "C6 Bank", "itau": "Itaú", "bb": "Banco do Brasil", "kmv": "KM de Vantagens",
          "bradesco": "Bradesco", "caixa": "Caixa", "porto": "Porto Bank", "xp": "XP", "btg": "BTG",
-         "qatar": "Qatar Privilege Club", "iberia": "Iberia (Avios)", "tap": "TAP Miles&Go"}
+         "qatar": "Qatar Privilege Club", "iberia": "Iberia (Avios)", "tap": "TAP Miles&Go",
+         "flyingblue": "Flying Blue", "aeroplan": "Aeroplan", "lifemiles": "LifeMiles", "picpay": "PicPay",
+         "nubank": "Nubank", "sicredi": "Sicredi",
+         "american": "AAdvantage", "united": "United MileagePlus", "turkish": "Turkish Miles&Smiles",
+         "alaska": "Alaska Mileage Plan", "virginatlantic": "Virgin Atlantic", "etihad": "Etihad Guest",
+         "emirates": "Emirates Skywards", "delta": "Delta SkyMiles"}
 
 # Site oficial de cada programa: é para lá que o usuário vai, não para o blog.
 SITES = {"smiles": "https://www.smiles.com.br/", "azul": "https://www.voeazul.com.br/br/pt/programa-fidelidade",
@@ -122,4 +127,34 @@ def formatar_emissao(e: dict) -> str:
         acoes.append(f'<a href="{esc(u)}">Abrir {esc(prog)}</a>')
     acoes.append(f'<a href="{SITE}#passagens">Ver todas</a>')
     linhas.append(" · ".join(acoes))
+    return "\n".join(linhas)
+
+
+CABINE = {"economica": "econômica", "premium": "premium", "executiva": "executiva", "primeira": "primeira classe"}
+SITE_PREMIO = {"smiles": "https://www.smiles.com.br", "azul": "https://www.voeazul.com.br",
+               "qatar": "https://www.qatarairways.com/pt-br/privilege-club.html",
+               "american": "https://www.aa.com", "flyingblue": "https://www.flyingblue.com",
+               "aeroplan": "https://www.aircanada.com/aeroplan", "united": "https://www.united.com",
+               "lifemiles": "https://www.lifemiles.com", "turkish": "https://www.turkishairlines.com"}
+
+
+def _data_br(iso: str) -> str:
+    return f"{iso[8:10]}/{iso[5:7]}/{iso[:4]}"
+
+
+def formatar_premio(o: dict, titulo: str = "Passagem em milhas") -> str:
+    prog = NOMES.get(o["programa"], o["programa"].title())
+    linhas = [f"🎫 <b>{titulo}: {o['origem']} → {o['destino']}</b>",
+              f"{_data_br(o['data'])} · {CABINE.get(o['cabine'], o['cabine'])}"
+              + (" · voo direto" if o.get("direto") else "")
+              + (f" · {o['assentos']} assento(s)" if o.get("assentos") else ""),
+              f"{o['milhas']:,}".replace(",", ".") + f" milhas {prog}"
+              + (f" + taxas de {o['moeda_taxas']} {o['taxas']:.0f}" if o.get("taxas") else "")]
+    if o.get("custo_reais"):
+        linhas.append(f"Custo estimado das milhas: ~{_reais(o['custo_reais'])}")
+    if o.get("cias"):
+        linhas.append(f"Operado por: {o['cias']}")
+    linhas.append("Disponibilidade muda rápido: confira no site antes de transferir pontos.")
+    if SITE_PREMIO.get(o["programa"]):
+        linhas.append(f'<a href="{SITE_PREMIO[o["programa"]]}">Abrir {html.escape(prog)}</a> · <a href="{SITE}">Ver todas</a>')
     return "\n".join(linhas)

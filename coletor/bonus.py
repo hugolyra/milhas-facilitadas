@@ -19,7 +19,7 @@ RE_ATE_DATA = re.compile(
     r"at[eé]\s+(?:[a-zçáéíóú-]+,?\s+)?(?:o\s+)?(?:dia\s+)?(\d{1,2})(?![\d%])(?!\s?%)"
     r"(?:/(\d{1,2}))?(?:\s+de\s+([a-zç]+))?", re.I)
 RE_CPM = re.compile(r"CPM\s+(?:a\s+partir\s+de|de|por)?\s*R\$\s?(\d{1,3}(?:,\d{1,2})?)", re.I)
-RE_ATE_HOJE = re.compile(r"at[eé]\s+hoje|s[oó]\s+hoje|termina(?:m)?\s+hoje|[uú]ltimo\s+dia|[uú]ltimas\s+horas", re.I)
+RE_ATE_HOJE = re.compile(r"at[eé]\s+hoje|s[oó]\s+hoje|termina(?:m)?\s+hoje|[uú]ltimo\s+dia|[uú]ltimas\s+horas|acaba(?:m)?\s+hoje", re.I)
 
 
 def _sem_acento(s: str) -> str:

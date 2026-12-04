@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
 
-from . import bonus, config, grupos, http, milheiro, telegram
+from . import bonus, config, grupos, http, milheiro, premios, telegram
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -98,6 +98,14 @@ def main(argv=None):
     ref = milheiro.referencias(list(promos.values()), hoje, mercado_auto)
     _gravar("milheiro.json", ref)
 
+    novos_vigiados = []
+    if "--sem-premios" not in argv:
+        anterior = _ler("premios.json", {})
+        if (pr := premios.coletar(hoje, ref, anterior.get("gerado_em"))):
+            _gravar("premios.json", pr)
+            ja = set(_ler("premios_enviados.json", []))
+            novos_vigiados = [o for o in pr["vigiados"] if o["id"] not in ja]
+
     sm = []
     if "--sem-sitemap" not in argv:
         estado = _ler("sitemap_estado.json", {})
@@ -124,6 +132,11 @@ def main(argv=None):
             if grupos.interessa(e) and e["id"] not in enviadas_e and telegram.enviar(telegram.formatar_emissao(e)):
                 enviadas_e.add(e["id"])
         _gravar("emissoes_enviadas.json", sorted(enviadas_e))
+        ja = set(_ler("premios_enviados.json", []))
+        for o in novos_vigiados:
+            if telegram.enviar(telegram.formatar_premio(o, f"Executiva liberada ({o['alvo']})" if o.get("alvo") else "Passagem em milhas")):
+                ja.add(o["id"])
+        _gravar("premios_enviados.json", sorted(ja))
         for linha in sm[:5]:
             telegram.enviar(f"📄 Página oficial nova/alterada\n{linha}")
         _gravar("alertas_v2.json", sorted(enviados))

@@ -32,6 +32,9 @@ PROGRAMAS = {
     "qatar": ["qatar", "privilege club"],
     "iberia": ["iberia club", "iberia plus", "iberia", "avios"],
     "tap": ["tap", "miles&go"],
+    "flyingblue": ["flying blue", "air france", "klm"],
+    "aeroplan": ["aeroplan"],
+    "lifemiles": ["lifemiles"],
 }
 
 # Origens de pontos (bancos/programas de cartão).
@@ -47,6 +50,9 @@ ORIGENS = {
     "porto": ["porto bank", "porto"],
     "xp": ["xp"],
     "btg": ["btg"],
+    "picpay": ["picpay"],
+    "nubank": ["nubank"],
+    "sicredi": ["sicredi"],
     "itau": ["itaú", "itau"],
     "bb": ["banco do brasil", "bb"],
     "todos": ["todos os parceiros", "parceiros", "bancos"],
@@ -89,3 +95,19 @@ MENSAGENS_POR_GRUPO = 80
 # Alertas de passagem que vão para o Telegram do usuário: rotas que tocam estes aeroportos.
 # Vazio = todas. O site mostra todas, com filtro.
 AEROPORTOS_INTERESSE = ["REC"]
+
+# --- Passagens-prêmio (Seats.aero Pro, busca em cache: ~1.000 chamadas/dia no plano) ---
+PREMIOS_DIAS = 330  # janela de datas a partir de hoje
+PREMIOS_BUSCAS = [
+    {"nome": "Europa", "origens": ["REC", "GRU", "GIG"],
+     "destinos": ["LIS", "OPO", "MAD", "BCN", "CDG", "FCO", "LHR", "AMS", "FRA", "IST"]},
+    {"nome": "América do Norte", "origens": ["REC", "GRU", "GIG"],
+     "destinos": ["MIA", "MCO", "FLL", "JFK", "EWR", "ATL", "IAH", "YYZ"]},
+    {"nome": "América do Sul", "origens": ["REC", "GRU", "GIG"],
+     "destinos": ["EZE", "AEP", "SCL", "MVD", "LIM", "BOG"]},
+    {"nome": "Ásia e Oriente Médio", "origens": ["GRU"],
+     "destinos": ["DOH", "DXB", "HND", "NRT"], "cabines": "business"},
+]
+# Voos específicos para vigiar executiva (alerta quando aparecer assento). Viagem ao Japão: pausado a pedido.
+# Exemplo: {"nome": "Japão ida 1", "origem": "GRU", "destino": "DOH", "data": "2027-01-18", "cabine": "executiva", "programa": "qatar"}
+PREMIOS_VIGIAR: list[dict] = []
