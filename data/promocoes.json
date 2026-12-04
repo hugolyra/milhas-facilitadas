@@ -417,7 +417,7 @@
   "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
   "link": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/": {
   "id": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
@@ -521,6 +521,21 @@
   "publicado": "2026-12-03T11:00:50+00:00",
   "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
   "link": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/": {
+  "id": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "livelo",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-04T11:00:24+00:00",
+  "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+  "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
  }
