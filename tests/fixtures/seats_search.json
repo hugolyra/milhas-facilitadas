@@ -1,0 +1,9 @@
+{"data":[
+ {"ID":"a1","RouteID":"r1","Route":{"OriginAirport":"REC","DestinationAirport":"LIS","Source":"smiles"},"Date":"2027-03-10","Source":"smiles",
+  "YAvailable":true,"YMileageCost":"45000","YMileageCostRaw":45000,"YRemainingSeats":4,"YDirect":true,"YAirlines":"TP","YTotalTaxes":38900,"TaxesCurrency":"BRL",
+  "JAvailable":false,"JMileageCost":"0","JMileageCostRaw":0,"UpdatedAt":"2026-12-04T08:00:00Z"},
+ {"ID":"a2","Route":{"OriginAirport":"REC","DestinationAirport":"LIS","Source":"smiles"},"Date":"2027-03-10","Source":"smiles",
+  "YAvailable":true,"YMileageCostRaw":60000,"JAvailable":true,"JMileageCostRaw":180000,"JAirlines":"TP"},
+ {"ID":"a3","Route":{"OriginAirport":"GRU","DestinationAirport":"DOH","Source":"qatar"},"Date":"2027-01-18","Source":"qatar",
+  "YAvailable":false,"JAvailable":true,"JMileageCostRaw":70000,"JRemainingSeats":2,"JDirect":true,"JAirlines":"QR","JTotalTaxes":21000,"TaxesCurrency":"USD"}
+],"count":3,"hasMore":true,"moreURL":"https://seats.aero/partnerapi/search?cursor=1&skip=3"}
