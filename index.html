@@ -91,6 +91,10 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
     <p class="small">Alertas de emissão encontrados nas comunidades de milhas nos últimos 45 dias. Filtre por aeroporto ou cidade.</p>
     <form class="form" id="fpas"><label>Aeroporto ou cidade<input id="p_f" placeholder="Ex.: REC ou Recife"></label>
       <label>Cabine<select id="p_c"><option value="">Todas</option><option>Econômica</option><option>Executiva</option></select></label></form>
+    <h3 style="margin-top:22px">Disponibilidade real nos programas</h3>
+    <p class="small" id="prem-sub">Menor preço encontrado por rota e cabine nos próximos 11 meses, atualizado uma vez por dia.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Rota</th><th>Cabine</th><th>Data</th><th>Programa</th><th class="num">Milhas</th><th class="num">Taxas</th><th class="num">Custo das milhas</th></tr></thead><tbody id="prem"></tbody></table></div>
+    <h3 style="margin-top:28px">Alertas das comunidades</h3>
     <div class="grid" id="emis"></div>
   </section>
 
@@ -167,7 +171,7 @@ function agrupar(lista){
     milheiro:gr.find(x=>x.milheiro)?.milheiro||null,fontes:gr,publicado:gr[gr.length-1].publicado}));
 }
 
-let PROMOS=[],MIL=null,EMIS=[],HOJE=hojeISO();
+let PROMOS=[],MIL=null,EMIS=[],PREM=null,HOJE=hojeISO();
 
 async function carregar(nome){
   for(const base of [RAW,'data/']){
@@ -224,9 +228,15 @@ function renderHoje(){
 }
 
 // ---------- passagens em milhas ----------
+const CAB={economica:'Econômica',premium:'Premium',executiva:'Executiva',primeira:'Primeira'};
+const PREM_N={smiles:'Smiles',azul:'Azul Fidelidade',qatar:'Qatar (Avios)',american:'AAdvantage',flyingblue:'Flying Blue',aeroplan:'Aeroplan',united:'United',lifemiles:'LifeMiles',turkish:'Turkish Miles&Smiles',alaska:'Alaska',virginatlantic:'Virgin Atlantic',etihad:'Etihad Guest',emirates:'Emirates Skywards',delta:'Delta SkyMiles',iberia:'Iberia (Avios)'};
 function renderPassagens(){
   const f=($('#p_f').value||'').trim().toLowerCase(),c=$('#p_c').value;
   const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const pr=(PREM?.resumo||[]).filter(o=>(!f||norm(o.origem+' '+o.destino).includes(norm(f)))&&(!c||norm(CAB[o.cabine]||'')===norm(c)));
+  $('#prem').innerHTML=pr.length?pr.map(o=>`<tr><td>${esc(o.origem)} → ${esc(o.destino)}${o.direto?' <span class="small">direto</span>':''}</td><td>${CAB[o.cabine]||esc(o.cabine)}</td><td>${dm(o.data)}/${o.data.slice(2,4)}</td><td>${esc(PREM_N[o.programa]||o.programa)}</td><td class="num"><b>${o.milhas.toLocaleString('pt-BR')}</b></td><td class="num">${o.taxas?esc(o.moeda_taxas||'')+' '+Math.round(o.taxas).toLocaleString('pt-BR'):'—'}</td><td class="num">${o.custo_reais?'~'+brl0(o.custo_reais):'—'}</td></tr>`).join('')
+    :`<tr><td colspan="7" class="small">${PREM?'Nada para esse filtro.':'A busca de disponibilidade liga assim que a chave do Seats.aero estiver configurada.'}</td></tr>`;
+  if(PREM)$('#prem-sub').textContent=`Menor preço por rota e cabine nos próximos 11 meses. Atualizado em ${dm(PREM.gerado_em)}. A disponibilidade muda rápido: confira no programa antes de transferir pontos.`;
   const lista=(EMIS||[]).filter(e=>(!f||norm(`${e.origem.iata} ${e.origem.cidade} ${e.destino.iata} ${e.destino.cidade}`).includes(norm(f)))&&(!c||norm(e.cabine||'').includes(norm(c))));
   $('#emis').innerHTML=lista.length?lista.slice(0,60).map(e=>{
     const mil=e.milhas?`<div class="pct">${(e.milhas/1000).toLocaleString('pt-BR')} mil</div><div>milhas ${esc(NOME(e.programa)||e.programa_texto)}${e.por_trecho?' o trecho':''} + taxas</div>`:`<div>${esc(e.custo_texto||'')}</div>`;
@@ -340,6 +350,7 @@ const em30=new Date(Date.now()+30*864e5);$('#v_ida').value=new Date(em30-em30.ge
     const [p,m]=await Promise.all([carregar('promocoes.json'),carregar('milheiro.json')]);
     PROMOS=Object.values(p||{});MIL=m;
     try{EMIS=await carregar('emissoes.json')}catch(e){EMIS=[]}
+    try{PREM=await carregar('premios.json')}catch(e){PREM=null}
     $('#rodape').textContent=`Referência do milheiro gerada em ${dm(MIL.gerado_em)}/${MIL.gerado_em.slice(0,4)}. Promoções lidas de blogs especializados e atualizadas a cada 2 horas. Confira sempre o regulamento antes de transferir.`;
   }catch(e){
     $('#manchete').textContent='Não consegui carregar os dados agora';
