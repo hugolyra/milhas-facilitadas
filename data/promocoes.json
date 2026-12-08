@@ -643,5 +643,35 @@
   "link": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/": {
+  "id": "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "premmia",
+  "percentual": 120,
+  "milheiro": null,
+  "cpm": 15.32,
+  "prazo": null,
+  "publicado": "2026-12-08T15:15:06+00:00",
+  "titulo": "Azul oferece até 120% de bônus nas transferências da Premmia – CPM a partir de R$ 15,32",
+  "link": "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/": {
+  "id": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "premmia",
+  "percentual": 120,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-08T16:00:54+00:00",
+  "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+  "link": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }

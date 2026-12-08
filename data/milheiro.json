@@ -32,9 +32,9 @@
   },
   "azul": {
    "aquisicao": {
-    "valor": 29.13,
-    "via": "livelo",
-    "bonus": 0
+    "valor": 15.32,
+    "via": "premmia",
+    "bonus": 120
    },
    "aquisicao_tipica": {
     "valor": 13.64,
