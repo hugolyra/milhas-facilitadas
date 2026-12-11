@@ -597,7 +597,7 @@
   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/": {
   "id": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
@@ -612,7 +612,7 @@
   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Inter Loop",
   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/": {
   "id": "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/",
@@ -627,7 +627,7 @@
   "titulo": "Smiles e Sicredi: até 70% de bônus na transferência de pontos",
   "link": "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/": {
   "id": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
@@ -642,7 +642,7 @@
   "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
   "link": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/": {
   "id": "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/",
@@ -698,8 +698,8 @@
   "milheiro": null,
   "cpm": null,
   "prazo": null,
-  "publicado": "2026-12-09T13:14:33+00:00",
-  "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+  "publicado": "2026-12-10T19:08:14+00:00",
+  "titulo": "Prorrogado! Smiles oferece até 80% de bônus nas transferências de pontos dos bancos",
   "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
   "fonte": "Passageiro de Primeira",
   "status": "provavel"
@@ -731,6 +731,81 @@
   "publicado": "2026-12-09T22:00:58+00:00",
   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
   "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
+  "fonte": "Pontos pra Voar",
+  "status": "encerrada"
+ },
+ "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/": {
+  "id": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "porto",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-10T14:45:43+00:00",
+  "titulo": "LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank",
+  "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/": {
+  "id": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "todos",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-10T13:16:04+00:00",
+  "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
+  "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/": {
+  "id": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "todos",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-10T18:00:22+00:00",
+  "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+  "link": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/": {
+  "id": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/",
+  "tipo": "transferencia",
+  "programa": "smiles",
+  "origem": "todos",
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-10T16:00:13+00:00",
+  "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
+  "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/": {
+  "id": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "porto",
+  "percentual": 25,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-12-10",
+  "publicado": "2026-12-10T15:30:32+00:00",
+  "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
+  "link": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
   "fonte": "Pontos pra Voar",
   "status": "encerrada"
  }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10",
+ "gerado_em": "2026-12-11",
  "custo_origem": {
   "livelo": {
    "valor": 29.13,
@@ -22,7 +22,7 @@
    "aquisicao_tipica": {
     "valor": 16.18,
     "via": "livelo",
-    "bonus_mediano": 80
+    "bonus_mediano": 80.0
    },
    "mercado": {
     "valor": 15.5,
@@ -32,14 +32,14 @@
   },
   "azul": {
    "aquisicao": {
-    "valor": 15.32,
-    "via": "premmia",
-    "bonus": 120
+    "valor": 14.56,
+    "via": "livelo",
+    "bonus": 100
    },
    "aquisicao_tipica": {
-    "valor": 13.64,
+    "valor": 14.29,
     "via": "esfera",
-    "bonus_mediano": 120.0
+    "bonus_mediano": 110.0
    },
    "mercado": {
     "valor": 13.0,
