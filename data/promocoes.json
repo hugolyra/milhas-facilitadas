@@ -822,7 +822,7 @@
   "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67",
   "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/": {
   "id": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
@@ -837,7 +837,7 @@
   "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
   "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-de-bonus-nas-transferencias-com-parceiros/": {
   "id": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-de-bonus-nas-transferencias-com-parceiros/",
@@ -866,6 +866,81 @@
   "publicado": "2026-12-11T20:00:42+00:00",
   "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
   "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
+  "fonte": "Pontos pra Voar",
+  "status": "verificar"
+ },
+ "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/": {
+  "id": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "nubank",
+  "percentual": 35,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-14T21:10:11+00:00",
+  "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
+  "link": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/": {
+  "id": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+  "tipo": "compra",
+  "programa": "livelo",
+  "origem": null,
+  "percentual": 55,
+  "milheiro": 28.06,
+  "cpm": null,
+  "prazo": "2026-12-15",
+  "publicado": "2026-12-14T13:43:18+00:00",
+  "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus – milheiro a partir de R$ 28,06",
+  "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+  "fonte": "Passageiro de Primeira",
+  "status": "ativa"
+ },
+ "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/": {
+  "id": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "picpay",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-14T13:19:59+00:00",
+  "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+  "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/": {
+  "id": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
+  "tipo": "transferencia",
+  "programa": "smiles",
+  "origem": "itau",
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-14T14:00:21+00:00",
+  "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
+  "link": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/": {
+  "id": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "picpay",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-14T13:19:58+00:00",
+  "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
+  "link": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
  }

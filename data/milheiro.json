@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-14",
+ "gerado_em": "2026-12-15",
  "custo_origem": {
   "livelo": {
-   "valor": 29.13,
-   "fonte": "https://passageirodeprimeira.com/livelo-oferece-ate-571-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2913/",
-   "data": "2026-11-27"
+   "valor": 28.06,
+   "fonte": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+   "data": "2026-12-14"
   },
   "esfera": {
    "valor": 30.0,
@@ -15,12 +15,12 @@
  "programas": {
   "smiles": {
    "aquisicao": {
-    "valor": 29.13,
+    "valor": 28.06,
     "via": "livelo",
     "bonus": 0
    },
    "aquisicao_tipica": {
-    "valor": 16.18,
+    "valor": 15.59,
     "via": "livelo",
     "bonus_mediano": 80
    },
@@ -32,14 +32,14 @@
   },
   "azul": {
    "aquisicao": {
-    "valor": 29.13,
+    "valor": 28.06,
     "via": "livelo",
     "bonus": 0
    },
    "aquisicao_tipica": {
-    "valor": 14.29,
-    "via": "esfera",
-    "bonus_mediano": 110.0
+    "valor": 14.03,
+    "via": "livelo",
+    "bonus_mediano": 100.0
    },
    "mercado": {
     "valor": 13.0,
@@ -49,12 +49,12 @@
   },
   "latam": {
    "aquisicao": {
-    "valor": 25.67,
-    "via": "premmia",
-    "bonus": 50
+    "valor": 28.06,
+    "via": "livelo",
+    "bonus": 0
    },
    "aquisicao_tipica": {
-    "valor": 23.3,
+    "valor": 22.45,
     "via": "livelo",
     "bonus_mediano": 25
    },
