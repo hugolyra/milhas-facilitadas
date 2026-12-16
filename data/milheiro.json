@@ -15,9 +15,9 @@
  "programas": {
   "smiles": {
    "aquisicao": {
-    "valor": 28.06,
-    "via": "livelo",
-    "bonus": 0
+    "valor": 16.67,
+    "via": "esfera",
+    "bonus": 80
    },
    "aquisicao_tipica": {
     "valor": 15.59,
@@ -32,9 +32,9 @@
   },
   "azul": {
    "aquisicao": {
-    "valor": 28.06,
+    "valor": 14.03,
     "via": "livelo",
-    "bonus": 0
+    "bonus": 100
    },
    "aquisicao_tipica": {
     "valor": 14.03,
