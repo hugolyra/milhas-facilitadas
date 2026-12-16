@@ -897,7 +897,7 @@
   "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus – milheiro a partir de R$ 28,06",
   "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
   "fonte": "Passageiro de Primeira",
-  "status": "ativa"
+  "status": "encerrada"
  },
  "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/": {
   "id": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
@@ -941,6 +941,36 @@
   "publicado": "2026-12-14T13:19:58+00:00",
   "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
   "link": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/": {
+  "id": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "porto",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-15T13:00:18+00:00",
+  "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
+  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/": {
+  "id": "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "nubank",
+  "percentual": 35,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-15T19:00:31+00:00",
+  "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
+  "link": "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
  }
