@@ -15,14 +15,14 @@
  "programas": {
   "smiles": {
    "aquisicao": {
-    "valor": 16.67,
-    "via": "esfera",
+    "valor": 15.59,
+    "via": "livelo",
     "bonus": 80
    },
    "aquisicao_tipica": {
     "valor": 15.59,
     "via": "livelo",
-    "bonus_mediano": 80
+    "bonus_mediano": 80.0
    },
    "mercado": {
     "valor": 15.5,
