@@ -907,12 +907,12 @@
   "percentual": 100,
   "milheiro": null,
   "cpm": null,
-  "prazo": null,
-  "publicado": "2026-12-14T13:19:59+00:00",
-  "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+  "prazo": "2026-12-17",
+  "publicado": "2026-12-17T20:10:18+00:00",
+  "titulo": "Últimas horas: Azul Fidelidade e PicPay oferecem até 100% de bônus na transferência de cashback em pontos",
   "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "ativa"
  },
  "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/": {
   "id": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
@@ -1048,5 +1048,20 @@
   "link": "https://pontospravoar.com/smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/": {
+  "id": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "picpay",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-12-17",
+  "publicado": "2026-12-17T21:30:04+00:00",
+  "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+  "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+  "fonte": "Pontos pra Voar",
+  "status": "ativa"
  }
 }
