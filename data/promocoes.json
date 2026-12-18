@@ -1063,5 +1063,35 @@
   "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
   "fonte": "Pontos pra Voar",
   "status": "encerrada"
+ },
+ "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/": {
+  "id": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+  "tipo": "transferencia",
+  "programa": "azul",
+  "origem": "todos",
+  "percentual": 100,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-12-18",
+  "publicado": "2026-12-18T18:00:26+00:00",
+  "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+  "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+  "fonte": "Pontos pra Voar",
+  "status": "ativa"
+ },
+ "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/": {
+  "id": "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
+  "tipo": "transferencia",
+  "programa": null,
+  "origem": "livelo",
+  "percentual": 10,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-18T14:00:50+00:00",
+  "titulo": "Nova parceria! Livelo oferece 10% de bônus na transferência de pontos Premmia",
+  "link": "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
