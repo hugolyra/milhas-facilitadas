@@ -882,7 +882,7 @@
   "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
   "link": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
   "fonte": "Passageiro de Primeira",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/": {
   "id": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
@@ -912,7 +912,7 @@
   "titulo": "Últimas horas: Azul Fidelidade e PicPay oferecem até 100% de bônus na transferência de cashback em pontos",
   "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
   "fonte": "Passageiro de Primeira",
-  "status": "ativa"
+  "status": "encerrada"
  },
  "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/": {
   "id": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
@@ -927,7 +927,7 @@
   "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
   "link": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/": {
   "id": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
@@ -942,7 +942,7 @@
   "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
   "link": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
   "fonte": "Pontos pra Voar",
-  "status": "provavel"
+  "status": "verificar"
  },
  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/": {
   "id": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
@@ -1062,6 +1062,6 @@
   "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
   "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
   "fonte": "Pontos pra Voar",
-  "status": "ativa"
+  "status": "encerrada"
  }
 }
