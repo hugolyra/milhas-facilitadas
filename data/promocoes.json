@@ -1093,5 +1093,20 @@
   "link": "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/": {
+  "id": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
+  "tipo": "transferencia",
+  "programa": "smiles",
+  "origem": "todos",
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-19T16:01:00+00:00",
+  "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+  "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
