@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-20",
  "custo_origem": {
   "livelo": {
    "valor": 28.06,
@@ -32,9 +32,9 @@
   },
   "azul": {
    "aquisicao": {
-    "valor": 14.03,
+    "valor": 28.06,
     "via": "livelo",
-    "bonus": 100
+    "bonus": 0
    },
    "aquisicao_tipica": {
     "valor": 14.03,
