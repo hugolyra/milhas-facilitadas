@@ -1108,5 +1108,50 @@
   "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/": {
+  "id": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+  "tipo": "compra",
+  "programa": "smiles",
+  "origem": null,
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-21T15:03:10+00:00",
+  "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+  "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/": {
+  "id": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
+  "tipo": "compra",
+  "programa": "livelo",
+  "origem": null,
+  "percentual": 55,
+  "milheiro": 29.93,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-21T14:19:22+00:00",
+  "titulo": "Livelo oferece 55% de desconto na compra de pontos – milheiro a partir de R$ 29,93",
+  "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
+ },
+ "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/": {
+  "id": "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/",
+  "tipo": "compra",
+  "programa": "livelo",
+  "origem": null,
+  "percentual": 55,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-21T16:00:48+00:00",
+  "titulo": "Compre pontos Livelo com 55% de desconto na compra de pontos + 5 extra no Pix",
+  "link": "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
