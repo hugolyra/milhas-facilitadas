@@ -1168,5 +1168,20 @@
   "link": "https://pontospravoar.com/gift-milhas-smiles-oferece-775-de-desconto-na-compra-de-milhas-para-presentear/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/": {
+  "id": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+  "tipo": "transferencia",
+  "programa": "latam",
+  "origem": "nubank",
+  "percentual": 35,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-22T16:30:28+00:00",
+  "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+  "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+  "fonte": "Passageiro de Primeira",
+  "status": "provavel"
  }
 }
