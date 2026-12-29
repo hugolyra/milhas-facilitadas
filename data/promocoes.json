@@ -1198,5 +1198,20 @@
   "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
   "fonte": "Pontos pra Voar",
   "status": "provavel"
+ },
+ "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/": {
+  "id": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
+  "tipo": "transferencia",
+  "programa": "smiles",
+  "origem": "todos",
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": "2026-12-29",
+  "publicado": "2026-12-29T12:00:54+00:00",
+  "titulo": "Último dia! Smiles oferece até 80% de bônus nas transferências de pontos",
+  "link": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
+  "fonte": "Pontos pra Voar",
+  "status": "ativa"
  }
 }

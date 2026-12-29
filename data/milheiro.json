@@ -22,7 +22,7 @@
    "aquisicao_tipica": {
     "valor": 15.59,
     "via": "livelo",
-    "bonus_mediano": 80.0
+    "bonus_mediano": 80
    },
    "mercado": {
     "valor": 15.5,
