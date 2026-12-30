@@ -1213,5 +1213,20 @@
   "link": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
   "fonte": "Pontos pra Voar",
   "status": "encerrada"
+ },
+ "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/": {
+  "id": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
+  "tipo": "transferencia",
+  "programa": "smiles",
+  "origem": "todos",
+  "percentual": 80,
+  "milheiro": null,
+  "cpm": null,
+  "prazo": null,
+  "publicado": "2026-12-30T12:02:27+00:00",
+  "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+  "link": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
+  "fonte": "Pontos pra Voar",
+  "status": "provavel"
  }
 }
